@@ -7,7 +7,7 @@ python scripts/generate_sample_data.py
 
 python src/models/train_baseline.py
 
-#-- zmiany w pliku csv-----
+#-- change in  csv-----
 conda activate opinionsai
 python src/models/train_baseline.py
 #---------------
@@ -17,7 +17,7 @@ conda activate opinionsai
 uvicorn src.api.main:app --reload --port 8000
 #-----------
 
-Aplikacja - http://localhost:8000
+app - http://localhost:8000
 Swagger - http://localhost:8000/docs
 
 #angular frontend
@@ -32,17 +32,17 @@ npx ng g c opinions-ai --skip-tests
 npx ng serve
 #-------------
 
-#-- zmiany----------
-#Generuj oba pliki (domyślnie 5000 wierszy):
+#-- change----------
+#generate both files (default 5000 rows):
 python scripts/generate_sample_data.py
 
-#tylko basic
+#only basic
 python scripts/generate_sample_data.py --basic --size 4000
 
-#tylko extended
+#only extended
 python scripts/generate_sample_data.py --extended --size 6000
 
-#potem na koniec
+#end
 python src/models/train_baseline.py
 # i restart backendu:
 uvicorn src.api.main:app --reload --port 8000
